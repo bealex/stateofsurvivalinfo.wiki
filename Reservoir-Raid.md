@@ -2,6 +2,14 @@ Languages: (TODO)
 
 If you are new to this event, please read [common information](https://github.com/bealex/stateofsurvivalinfo/wiki/Reservoir-Raid#rules-from-the-game).
 
+# Event organizer: 
+ - bealex ʕ ᵔᴥᵔ ʔ
+
+# Event progression
+ - Registration. Please register if you want to participate. If you can't or forgot, tell organizer via in-game private message or Discord.
+ - Team gathering. Organizer does it based on some internal magic. Then team registration. Registration ends on Thursday, 23:59 UTC.
+ - Match. Usually it is on Saturday, 21:00 UTC (to be changed, maybe...)
+
 # Basic rules
  - Each team has several buildings to control. Main buildings to control are selected with bold. Buildings that are selected on map are being opened in 30 minutes after match starts.
  - Porting instructions are different for teams. Please no porting after that (except for designated players).

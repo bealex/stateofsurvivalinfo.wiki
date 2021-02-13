@@ -24,6 +24,8 @@ Teams appear in one of the safe zones (red or blue). Similar buildings are descr
 
 # How to get selected for the raid
 
+First and foremost rule: be strong. You have to have good RR score that depends on: TODO
+
 # Directions
 
 Rules:

@@ -8,7 +8,7 @@ Main objective: BY CONTROLLING THE WATER BUILDINGS WE GET WATER, THE TEAM WITH M
 
 Teams appear in one of the safe zones (red or blue). Similar buildings are described as “further” and “closer” by distance from our safe zone.
 
-![](https://github.com/bealex/stateofsurvivalinfo/blob/main/ReservoirRaid/en/common.png?raw=true)
+![](https://github.com/bealex/stateofsurvivalinfo/blob/main/ReservoirRaid/en/common.jpg?raw=true)
 
 - Central Reservoir is the building located in the center of the map. Gives the most amount of water.
 - Treatment centers (aka Treatments or Large Reservoirs, one is closer, one is farther) are located northeast and southwest, look like towers. Great water income.
@@ -21,6 +21,8 @@ Teams appear in one of the safe zones (red or blue). Similar buildings are descr
 # Basic rules
  - Each team has several buildings to control. Don't try to control other buildings.
  - Porting instructions are different for teams. Please no porting after that (except for designated players).
+
+![](https://github.com/bealex/stateofsurvivalinfo/blob/main/ReservoirRaid/en/teams.jpg?raw=true)
 
 # How to get selected for the raid
 

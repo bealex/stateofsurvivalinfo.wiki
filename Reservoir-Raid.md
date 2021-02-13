@@ -19,7 +19,7 @@ Teams appear in one of the safe zones (red or blue). Similar buildings are descr
 - Solar Plant. Reduces time to control a building by 50%.
 
 # Basic rules
- - Each team has several buildings to control. Main buildings to control are selected with bold. Buildings that are selected on map are being opened in 30 minutes after match starts.
+ - Each team has several buildings to control. Don't try to control other buildings.
  - Porting instructions are different for teams. Please no porting after that (except for designated players).
 
 # How to get selected for the raid

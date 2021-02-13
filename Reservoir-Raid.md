@@ -1,0 +1,45 @@
+Languages: [en] [ru] [es] [de] [pl] [tr]
+
+# Rules from the game
+
+Event duration: 1 hour
+
+Main objective: BY CONTROLLING THE WATER BUILDINGS WE GET WATER, THE TEAM WITH MORE WATER WINS.
+
+Teams appear in one of the safe zones (red or blue). Similar buildings are described as “further” and “closer” by distance from our safe zone.
+
+
+
+- Central Reservoir is the building located in the center of the map. Gives the most amount of water.
+- Treatment centers (aka Treatments or Large Reservoirs, one is closer, one is farther) are located northeast and southwest, look like towers. Great water income.
+- Water Processing Plants (aka Reservoirs, one is closer, one is farther) are located near Treatment centers, are smaller in size.
+- Dev Camp. Sends zombie waves to hit enemy controlled buildings. Wounds 10/20/30/40/50% of enemy troops. Damage is increased per wave.
+- Munitions Factory. Increases troop damage by 15% and reduces enemy dmg by 15%.
+- Helipad. Reduces by 50% the free relocator cooldown.
+- Solar Plant. Reduces time to control a building by 50%.
+
+# Basic rules
+ - Each team has several buildings to control. Main buildings to control are selected with bold. Buildings that are selected on map are being opened in 30 minutes after match starts.
+ - Porting instructions are different for teams. Please no porting after that (except for designated players).
+
+# How to get selected for the raid
+
+# Directions
+
+Rules:
+ - no porting unless leader tells so.
+ - always fill rallies.
+ - follow the chat (both alliance and raid/team).
+ - marches must be: 66/8/26 or 60/10/30 (or close to that). All the time.
+ - send followup solo after rally.
+ - don't send troops to other team buildings unless specifically told so.
+ - put out the fire. You will burn fast, and teleport after that.
+ - if you are not rally leader — leave your best heroes at home.
+
+Common raid progression:
+ - Leader teleports and says where to port
+ - Rest of the team teleports where Leader tells to
+ - Fill buildings fast at first
+ - If kicked from the building, team leader starts rallies to the buildings
+ - Everyone else in the team fills their leader rallies
+ - Follow team specific directions

@@ -5,6 +5,12 @@ If you are new to this event, please read [common information](https://github.co
 # Event organizer: 
  - bealex ʕ ᵔᴥᵔ ʔ
 
+# Important. Please do this.
+ - **no porting** unless leader tells so.
+ - always **fill rallies**.
+ - follow **the chat** (both alliance and raid/team).
+ - marches must be: **66/8/26 or 60/10/30** (or close to that). All the time.
+
 # Event progression
  - Registration (Monday/Tuesday). Please register if you want to participate. If you can't or forgot, tell organizer via in-game private message or Discord.
  - Team gathering (Wednesday/Thursday). Organizer does it based on some internal magic. Then team registration. Registration ends on Thursday, 23:59 UTC.

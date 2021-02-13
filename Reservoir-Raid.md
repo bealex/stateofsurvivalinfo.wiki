@@ -6,7 +6,7 @@ Event duration: 1 hour
 
 Main objective: BY CONTROLLING THE WATER BUILDINGS WE GET WATER, THE TEAM WITH MORE WATER WINS.
 
-Teams appear in one of the safe zones (red or blue). Similar buildings are described as “further” and “closer” by distance from our safe zone.
+Teams appear in one of the safe zones (red or blue).
 
 ![](https://github.com/bealex/stateofsurvivalinfo/blob/main/ReservoirRaid/en/common.jpg?raw=true)
 

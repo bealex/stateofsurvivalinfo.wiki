@@ -1,4 +1,4 @@
-Languages: [en] [ru] [es] [de] [pl] [tr]
+Languages: (TODO)
 
 # Rules from the game
 

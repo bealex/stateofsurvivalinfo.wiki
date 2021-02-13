@@ -22,10 +22,10 @@ If you are new to this event, please read [common information](https://github.co
 First and foremost rule: be strong. You have to have good RR score that depends on: TODO
 
 # Directions
- - no porting unless leader tells so.
- - always fill rallies.
- - follow the chat (both alliance and raid/team).
- - marches must be: 66/8/26 or 60/10/30 (or close to that). All the time.
+ - **no porting** unless leader tells so.
+ - always **fill rallies**.
+ - follow **the chat** (both alliance and raid/team).
+ - marches must be: **66/8/26 or 60/10/30** (or close to that). All the time.
  - send followup solo after rally.
  - don't send troops to other team buildings unless specifically told so.
  - put out the fire. You will burn fast, and teleport after that.

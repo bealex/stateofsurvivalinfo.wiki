@@ -3,7 +3,7 @@ Languages: (TODO)
 If you are new to this event, please read [common information](https://github.com/bealex/stateofsurvivalinfo/wiki/Reservoir-Raid#rules-from-the-game).
 
 # Basic rules
- - Each team has several buildings to control. Main buildings to control are selected with bold. Buildings that are stroked on map are being opened in 30 minutes after match starts.
+ - Each team has several buildings to control. Main buildings to control are selected with bold. Buildings that are selected on map are being opened in 30 minutes after match starts.
  - Porting instructions are different for teams. Please no porting after that (except for designated players).
  - Each team has to have rules or specified participants who look for Water Tanks.
 

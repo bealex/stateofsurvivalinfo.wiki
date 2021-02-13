@@ -10,17 +10,19 @@ Teams appear in one of the safe zones (red or blue). Similar buildings are descr
 
 ![](https://github.com/bealex/stateofsurvivalinfo/blob/main/ReservoirRaid/en/common.jpg?raw=true)
 
-- Central Reservoir is the building located in the center of the map. Gives the most amount of water.
-- Treatment centers (aka Treatments or Large Reservoirs, one is closer, one is farther) are located northeast and southwest, look like towers. Great water income.
-- Water Processing Plants (aka Reservoirs, one is closer, one is farther) are located near Treatment centers, are smaller in size.
-- Dev Camp. Sends zombie waves to hit enemy controlled buildings. Wounds 10/20/30/40/50% of enemy troops. Damage is increased per wave.
-- Munitions Factory. Increases troop damage by 15% and reduces enemy dmg by 15%.
-- Helipad. Reduces by 50% the free relocator cooldown.
-- Solar Plant. Reduces time to control a building by 50%.
+ - Central Reservoir is the building located in the center of the map. Gives the most amount of water.
+ - Treatment centers (aka Treatments or Large Reservoirs, one is closer, one is farther) are located northeast and southwest, look like towers. Great water income.
+ - Water Processing Plants (aka Reservoirs, one is closer, one is farther) are located near Treatment centers, are smaller in size.
+ - Dev Camp. Sends zombie waves to hit enemy controlled buildings. Wounds 10/20/30/40/50% of enemy troops. Damage is increased per wave.
+ - Munitions Factory. Increases troop damage by 15% and reduces enemy dmg by 15%.
+ - Helipad. Reduces by 50% the free relocator cooldown.
+ - Solar Plant. Reduces time to control a building by 50%.
+ - Water Tanks. ???
 
 # Basic rules
  - Each team has several buildings to control. Don't try to control other buildings.
  - Porting instructions are different for teams. Please no porting after that (except for designated players).
+ - Each team has to have rules or specified participants who look for Water Tanks.
 
 ![](https://github.com/bealex/stateofsurvivalinfo/blob/main/ReservoirRaid/en/teams.jpg?raw=true)
 

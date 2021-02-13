@@ -55,3 +55,37 @@ Teams appear in one of the safe zones (red or blue).
  - Helipad. Reduces by 50% the free relocator cooldown.
  - Solar Plant. Reduces time to control a building by 50%.
  - Water Tanks. ???
+
+## Buildings water supply/effects
+
+Central:
+ - First time: Alliance 9000, Solo 4500
+ - Occupation: Alliance 1800/min, Solo: 900/min
+
+Water Treatment Centers:
+ - First time: Alliance 6000, Solo 3000
+ - Occupation: Alliance 1200/min, Solo: 600/min
+
+Water Processing Plants:
+ - First time: Alliance 3000, Solo 1500
+ - Occupation: Alliance 600/min, Solo: 300/min
+
+Munitions Factory: 
+ - First time: Alliance 1200, Solo 600
+ - Occupation: Alliance 240/min, Solo: 120/min
+ - +15% troop damage, –15% troop damage taken
+
+Solar Power Station: 
+ - First time: Alliance 1200, Solo 600
+ - Occupation: Alliance 240/min, Solo: 120/min
+ - –50% time to control buildings
+
+Dev Compound: 
+ - First time: Alliance 1200, Solo 600
+ - Occupation: Alliance 240/min, Solo: 120/min
+ - Zombie waves.
+
+Abandoned Helipad:
+ - First time: Alliance 1200, Solo 600
+ - Occupation: Alliance 240/min, Solo: 120/min
+ - -50% relocator cooldown

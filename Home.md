@@ -5,7 +5,7 @@ State of Survival, PnL information
 
 # Rules
  - [Water Reservoir Raid](https://github.com/bealex/stateofsurvivalinfo/wiki/Reservoir-Raid)
- - [Influencer Trap]()
+ - [Influencer Trap](https://github.com/bealex/stateofsurvivalinfo/wiki/Influencer-Trap)
 
 # Stories
 (maybe some day...)

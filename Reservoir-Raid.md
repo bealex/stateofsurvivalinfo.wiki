@@ -1,5 +1,34 @@
 Languages: (TODO)
 
+# Basic rules
+ - Each team has several buildings to control. Don't try to control other buildings.
+ - Porting instructions are different for teams. Please no porting after that (except for designated players).
+ - Each team has to have rules or specified participants who look for Water Tanks.
+
+![](https://github.com/bealex/stateofsurvivalinfo/blob/main/ReservoirRaid/en/teams.jpg?raw=true)
+
+# How to get selected for the raid
+
+First and foremost rule: be strong. You have to have good RR score that depends on: TODO
+
+# Directions
+ - no porting unless leader tells so.
+ - always fill rallies.
+ - follow the chat (both alliance and raid/team).
+ - marches must be: 66/8/26 or 60/10/30 (or close to that). All the time.
+ - send followup solo after rally.
+ - don't send troops to other team buildings unless specifically told so.
+ - put out the fire. You will burn fast, and teleport after that.
+ - if you are not rally leader — leave your best heroes at home.
+
+Common raid progression:
+ - Leader teleports and says where to port
+ - Rest of the team teleports where Leader tells to
+ - Fill buildings fast at first
+ - If kicked from the building, team leader starts rallies to the buildings
+ - Everyone else in the team fills their leader rallies
+ - Follow team specific directions
+
 # Rules from the game
 
 Event duration: 1 hour
@@ -18,34 +47,3 @@ Teams appear in one of the safe zones (red or blue).
  - Helipad. Reduces by 50% the free relocator cooldown.
  - Solar Plant. Reduces time to control a building by 50%.
  - Water Tanks. ???
-
-# Basic rules
- - Each team has several buildings to control. Don't try to control other buildings.
- - Porting instructions are different for teams. Please no porting after that (except for designated players).
- - Each team has to have rules or specified participants who look for Water Tanks.
-
-![](https://github.com/bealex/stateofsurvivalinfo/blob/main/ReservoirRaid/en/teams.jpg?raw=true)
-
-# How to get selected for the raid
-
-First and foremost rule: be strong. You have to have good RR score that depends on: TODO
-
-# Directions
-
-Rules:
- - no porting unless leader tells so.
- - always fill rallies.
- - follow the chat (both alliance and raid/team).
- - marches must be: 66/8/26 or 60/10/30 (or close to that). All the time.
- - send followup solo after rally.
- - don't send troops to other team buildings unless specifically told so.
- - put out the fire. You will burn fast, and teleport after that.
- - if you are not rally leader — leave your best heroes at home.
-
-Common raid progression:
- - Leader teleports and says where to port
- - Rest of the team teleports where Leader tells to
- - Fill buildings fast at first
- - If kicked from the building, team leader starts rallies to the buildings
- - Everyone else in the team fills their leader rallies
- - Follow team specific directions

@@ -1,5 +1,7 @@
 Languages: (TODO)
 
+If you are new to this event, please read [common information](https://github.com/bealex/stateofsurvivalinfo/wiki/Reservoir-Raid#rules-from-the-game).
+
 # Basic rules
  - Each team has several buildings to control. Don't try to control other buildings.
  - Porting instructions are different for teams. Please no porting after that (except for designated players).

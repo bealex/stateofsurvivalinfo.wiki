@@ -1,11 +1,11 @@
 State of Survival, PnL information
 
 # Basic information
- - Alliance rules
+ - [Alliance rules]()
 
 # Rules
- - Reservoir Raid
- - Influencer Trap
+ - [Water Reservoir Raid](https://github.com/bealex/stateofsurvivalinfo/wiki/Reservoir-Raid)
+ - [Influencer Trap]()
 
 # Stories
 (maybe some day...)

@@ -27,6 +27,6 @@ Be respectful in state chat/discord. Don't be abusive or disrespectful. Remember
 
 ## Participation
 1. Communication is required. Checking your PM and responding or following the instructions. Same with Alliance chat.
-2. Active participation in Throwdown (hitting the current requirement which will be posted in #🥊throwdown) Participating in Showdown (sending correct troop formation which will be posted in #⚔showdown-beta , as well as SvS (information posted in #🇫🇲state-vs-state) 
+2. Active participation in Throwdown (hitting the current requirement which will be posted in `#🥊throwdown` Discord) Participating in Showdown (sending correct troop formation which will be posted in `#⚔showdown-beta` Discord, as well as SvS (information posted in `#🇫🇲state-vs-state` Discord)
   - That doesn't mean being there for the entire time. But only getting minimum rewards, staying in hive and not helping does not count as participating. 
   - Exception: Communicating ahead of time that you'll not be available.

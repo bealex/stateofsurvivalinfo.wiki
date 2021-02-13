@@ -39,8 +39,6 @@ Main objective: BY CONTROLLING THE WATER BUILDINGS WE GET WATER, THE TEAM WITH M
 
 Teams appear in one of the safe zones (red or blue).
 
-![](https://github.com/bealex/stateofsurvivalinfo/blob/main/ReservoirRaid/en/common.jpg?raw=true)
-
  - Central Reservoir is the building located in the center of the map. Gives the most amount of water.
  - Treatment centers (aka Treatments or Large Reservoirs, one is closer, one is farther) are located northeast and southwest, look like towers. Great water income.
  - Water Processing Plants (aka Reservoirs, one is closer, one is farther) are located near Treatment centers, are smaller in size.

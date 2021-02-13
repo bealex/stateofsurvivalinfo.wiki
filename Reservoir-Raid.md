@@ -6,9 +6,9 @@ If you are new to this event, please read [common information](https://github.co
  - bealex ʕ ᵔᴥᵔ ʔ
 
 # Event progression
- - Registration. Please register if you want to participate. If you can't or forgot, tell organizer via in-game private message or Discord.
- - Team gathering. Organizer does it based on some internal magic. Then team registration. Registration ends on Thursday, 23:59 UTC.
- - Match. Usually it is on Saturday, 21:00 UTC (to be changed, maybe...)
+ - Registration (Monday/Tuesday). Please register if you want to participate. If you can't or forgot, tell organizer via in-game private message or Discord.
+ - Team gathering (Wednesday/Thursday). Organizer does it based on some internal magic. Then team registration. Registration ends on Thursday, 23:59 UTC.
+ - Match (Usually on Saturday, 21:00 UTC) (to be changed, maybe...). Read on about it.
 
 # Basic rules
  - Each team has several buildings to control. Main buildings to control are selected with bold. Buildings that are selected on map are being opened in 30 minutes after match starts.

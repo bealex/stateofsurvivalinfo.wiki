@@ -17,7 +17,7 @@ If you are new to this event, please read [common information](https://github.co
  - Match (Usually on Saturday, 21:00 UTC) (to be changed, maybe...). Read on about it.
 
 # Basic rules
- - Each team has several buildings to control. Main buildings to control are selected with bold. Buildings that are selected on map are being opened in 30 minutes after match starts.
+ - Each team has several buildings to control. Main buildings to control are selected with bold. Buildings that are selected on map are being opened in 15 minutes after match starts.
  - Porting instructions are different for teams. Please no porting after that (except for designated players).
  - Each team has to have rules or specified participants who look for Water Tanks.
 

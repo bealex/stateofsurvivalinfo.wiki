@@ -26,7 +26,7 @@ Be respectful in state chat/discord. Don't be abusive or disrespectful. Remember
     - Exception: if another alliance has attacked us it's fair to do to them what they did to us. (3 hits, zeroing, etc.) SS evidence and must be discussed with an officer prior to retaliation.
     - Exception: Accounts not in an alliance.
 3. No attacking those in top 20 during RR weekend. No attacking alliances during their horde or trap.
--
+
 1. Не бить плитки! Так же не собирать ресурсы на территории (в улье) других альянсов. На территории альянсов, входящих в семью, можно.
   - Исключение: если другой альянс фармит на нашей территории, в таком случае можно сбить с плитки.
   - Удар по палаткам не считается нападением на плитку.
@@ -45,7 +45,7 @@ Be respectful in state chat/discord. Don't be abusive or disrespectful. Remember
   - Exception: Communicating ahead of time that you'll not be available.
 
 1. Необходимо общение. Проверяйте свои ЛС, отвечайте или следуйте инструкциям. Тоже самое с чатом альянса.
-2. Активное участие в Вызове Альянсов ("Throwdown" выполнение требований, которые будут опубликованы в    `#🥊throwdown` Discord).
+2. Активное участие в Вызове Альянсов ("Throwdown" выполнение требований, которые будут опубликованы в       `#🥊throwdown` Discord).
 Участие в Бете ("Showdown" отправлять правильный состав войск, который будет опубликован в `#⚔showdown-beta` Discord), а так же SvS ("Война штатов" информация размещается в `#🇫🇲state-vs-state` Discord).
   - Это не означает, что необходимо постоянно присутствовать. Но получать минимальные награды, оставаться в улье и не помогать - не считается участием (это про войну штатов).
   - Исключение: Сообщить заранее, что вы не сможете принять участие.

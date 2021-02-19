@@ -11,21 +11,36 @@ If you are new to this event, please read [common information](https://github.co
  - follow **the chat** (both alliance and raid/team).
  - marches must be: **66/8/26 or 60/10/30** (or close to that). All the time.
 
+ - **не перемещаться** с места, если только лидер не скажет этого.
+ - всегда **заполнять рейды**.
+ - **следить за чатами**(чат альянса и чат рейда/команды).
+ - состав похода должен быть: **66/8/26 или 60/10/30** (или максимально близко к этому). Постоянно.
+
 # Event progression
  - Registration (Monday/Tuesday). Please register if you want to participate. If you can't or forgot, tell organizer via in-game private message or Discord.
  - Team gathering (Wednesday/Thursday). Organizer does it based on some internal magic. Then team registration. Registration ends on Thursday, 23:59 UTC.
  - Match (Usually on Saturday, 21:00 UTC) (to be changed, maybe...). Read on about it.
+
+ - Регистрация (Понедельник/Четверг). Пожалуйста, регистрируйтесь, если хотите принять участие. Если вы не можете или забыли, скажите организатору в ЛС в игре или Discord.
+ - Формирование Команд (Среда/Четверг). Организатор делает это, основываясь на некой внутренней магии. После команда регистрируется. Регистрация заканчивается в 23:59 UTC.
+ - Сражение (Обычно в Субботу, в 21:00 UTC) (будет изменено, возможно...).  Следите за обновлениями.
 
 # Basic rules
  - Each team has several buildings to control. Main buildings to control are selected with bold. Buildings that are selected on map are being opened in 15 minutes after match starts.
  - Porting instructions are different for teams. Please no porting after that (except for designated players).
  - Each team has to have rules or specified participants who look for Water Tanks.
 
+ - У каждой команды есть несколько зданий, которые она должна контролировать. Наиболее важное здание для контроля выделено жирным шрифтом. Здания, обеденные жирным контуром на карте, открываются через 30 минут после начала рейда.
+ - Инструкции по перемещению разные для всех команд. Пожалуйста, не двигайтесь с места после того, как займёте позицию (исключение специально назначенные игроки).
+ - У каждой команды должны быть правила или специальные участники, которые ищут Водосборники.
+
 ![](https://github.com/bealex/stateofsurvivalinfo/blob/main/ReservoirRaid/en/teams.jpg?raw=true)
 
 # How to get selected for the raid
 
 First and foremost rule: be strong. You have to have good RR score that depends on: TODO
+
+Первое и главное правило — быть сильным. У вас должен быть хороший счёт в RR, который зависит от: -
 
 # Directions
  - **no porting** unless leader tells so.
@@ -37,6 +52,15 @@ First and foremost rule: be strong. You have to have good RR score that depends 
  - put out the fire. You will burn fast, and teleport after that.
  - if you are not rally leader — leave your best heroes at home.
 
+ - **не перемещаться** с места, если только лидер не говорит этого делать.
+ - всегда **заполнять рейды**.
+ - следить за чатами(чат альянса и чат рейда/команды).
+ - состав похода должен быть: **66/8/26 или 60/10/30** (или максимально близко к этому). Постоянно.
+ - отправлять сразу следом за рейдом поход.
+ - не отправлять войска в здания других команд, если только не было примых указаний.
+ - тушиться. Вы быстро сгорите и вас выкинет в безопасную зону после этого.
+ - если вы не запускаете рейды, то оставляйте лучших героев дома.
+
 Common raid progression:
  - Leader teleports and says where to port
  - Rest of the team teleports where Leader tells to
@@ -44,6 +68,13 @@ Common raid progression:
  - If kicked from the building, team leader starts rallies to the buildings
  - Everyone else in the team fills their leader rallies
  - Follow team specific directions
+
+ - Лидер телепортируется и говорит, куда прыгать остальным.
+ - Участники команды прыгают туда, куда говорит Лидер команды.
+ - Первым делом быстро заполняются здания.
+ - Если выбили из здания, то лидер команды запускает рейд на здание.
+ - Все остальные участники команды заполняют рейд своего лидера.
+ - Соблюдать особым указаниям команды.
 
 # Rules from the game
 
@@ -60,7 +91,19 @@ Teams appear in one of the safe zones (red or blue).
  - Munitions Factory. Increases troop damage by 15% and reduces enemy dmg by 15%.
  - Helipad. Reduces by 50% the free relocator cooldown.
  - Solar Plant. Reduces time to control a building by 50%.
- - Water Tanks. ???
+ - Water Tanks appear three times. 36/26/16 minutes before the end of the raid.
+
+Продолжительность: 1 час
+Главная цель: КОНТРОЛИРУЯ ЗДАНИЯ, МЫ ПОЛУЧАЕМ ВОДУ. АЛЬЯНС, КОТОРЫЙ СОБЕРЁТ БОЛЬШЕ ВОДЫ, ПОБЕЖДАЕТ.
+Команды появляются в одной из двух безопасных зон (красной или синей).
+ - Центральный резервуар (Central Reservoir) — это здание, расположенное в центре карты. Оно даёт наибольшее количество воды.
+ - Водоочистные сооружения(они же Очистные или Большие резервуары, один ближе, другой дальше к центральному резервуару) расположены на северо-восточной и юго-западе, похожи на башни. Дают большое количество воды.
+ - Водообрабатывающие заводы (или Резервуары. Один ближе, другой дальше) располагаются рядом с Очистными, меньшего размера.
+ - База учёных (Dev Camp). Отправляет волну заражённых, чтобы атаковать здание, контролируемое противником. Ранит 10/20/30/40/50% войск противника. Урон увеличивается с каждой волной.
+ - Военный завод (Muni). Увеличивает урон войск на 15% и снижает урон войск противника на 15%.
+ - Посадочная площадка. Уменьшает на 50% время восстановления бесплатного релактора.
+ - Солнечная электростанция. Уменьшает время, необходимое для контролирования здания на 50%.
+ - Водосборники gоявляются три раза. За 36/26/16 минут до конца рейда.
 
 ## Buildings water supply/effects
 
@@ -95,3 +138,29 @@ Abandoned Helipad:
  - First time: Alliance 1200, Solo 600
  - Occupation: Alliance 240/min, Solo: 120/min
  - -50% relocator cooldown
+
+Центр:
+• Первый раз: Альянс 9000, Соло 4500
+• Контроль: Альянс 1800/мин, Соло: 900/мин
+Водоочистительных Центры:
+• Первый раз: Альянс 6000, Соло 3000
+• Контроль: Альянс 1200/мин, Соло: 600/мин
+Водообрабатывающие заводы:
+• Первый раз: Альянс 3000, Соло 1500
+• Контроль: Альянс 600/мин, Соло: 300/мин
+Военный завод:
+• Первый раз: Альянс 1200, Соло 600
+• Контроль: Альянс 240/мин, Соло: 120/мин
+• +15% урон войск, –15% урон войск противника
+Солнечная электростанция:
+• Первый раз: Альянс 1200, Соло 600
+• Контроль: Альянс 240/мин, Соло: 120/мин
+• –50% для контроля зданий.
+База учёных:
+• Первый: Альянс 1200, Соло 600
+• Контроль: Альянс 240/мин, Соло: 120/мин
+• Волна заражённых.
+Посадочная площадка:
+• Первый раз: Альянс 1200, Соло 600
+• Контроль: Альянс 240/мин, Соло: 120/мин
+• -50% восстановление бесплатного релактора.

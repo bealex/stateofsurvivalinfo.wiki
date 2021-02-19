@@ -11,6 +11,7 @@ If you are new to this event, please read [common information](https://github.co
  - follow **the chat** (both alliance and raid/team).
  - marches must be: **66/8/26 or 60/10/30** (or close to that). All the time.
 
+# Важно. Пожалуйста, делайте так.
  - **не перемещаться** с места, если только лидер не скажет этого.
  - всегда **заполнять рейды**.
  - **следить за чатами**(чат альянса и чат рейда/команды).
@@ -21,6 +22,7 @@ If you are new to this event, please read [common information](https://github.co
  - Team gathering (Wednesday/Thursday). Organizer does it based on some internal magic. Then team registration. Registration ends on Thursday, 23:59 UTC.
  - Match (Usually on Saturday, 21:00 UTC) (to be changed, maybe...). Read on about it.
 
+# N/A
  - Регистрация (Понедельник/Четверг). Пожалуйста, регистрируйтесь, если хотите принять участие. Если вы не можете или забыли, скажите организатору в ЛС в игре или Discord.
  - Формирование Команд (Среда/Четверг). Организатор делает это, основываясь на некой внутренней магии. После команда регистрируется. Регистрация заканчивается в 23:59 UTC.
  - Сражение (Обычно в Субботу, в 21:00 UTC) (будет изменено, возможно...).  Следите за обновлениями.
@@ -30,6 +32,7 @@ If you are new to this event, please read [common information](https://github.co
  - Porting instructions are different for teams. Please no porting after that (except for designated players).
  - Each team has to have rules or specified participants who look for Water Tanks.
 
+# Базовые правила
  - У каждой команды есть несколько зданий, которые она должна контролировать. Наиболее важное здание для контроля выделено жирным шрифтом. Здания, обеденные жирным контуром на карте, открываются через 30 минут после начала рейда.
  - Инструкции по перемещению разные для всех команд. Пожалуйста, не двигайтесь с места после того, как займёте позицию (исключение специально назначенные игроки).
  - У каждой команды должны быть правила или специальные участники, которые ищут Водосборники.
@@ -40,6 +43,7 @@ If you are new to this event, please read [common information](https://github.co
 
 First and foremost rule: be strong. You have to have good RR score that depends on: TODO
 
+# Как попасть в рейд
 Первое и главное правило — быть сильным. У вас должен быть хороший счёт в RR, который зависит от: -
 
 # Directions
@@ -52,6 +56,7 @@ First and foremost rule: be strong. You have to have good RR score that depends 
  - put out the fire. You will burn fast, and teleport after that.
  - if you are not rally leader — leave your best heroes at home.
 
+# Указания
  - **не перемещаться** с места, если только лидер не говорит этого делать.
  - всегда **заполнять рейды**.
  - следить за чатами(чат альянса и чат рейда/команды).
@@ -69,12 +74,13 @@ Common raid progression:
  - Everyone else in the team fills their leader rallies
  - Follow team specific directions
 
- - Лидер телепортируется и говорит, куда прыгать остальным.
- - Участники команды прыгают туда, куда говорит Лидер команды.
- - Первым делом быстро заполняются здания.
- - Если выбили из здания, то лидер команды запускает рейд на здание.
- - Все остальные участники команды заполняют рейд своего лидера.
- - Соблюдать особым указаниям команды.
+Обычный ход рейда
+ - Лидер телепортируется и говорит/ставит маркер, куда прыгать остальным.
+ - Участники команды прыгают туда, куда указал Лидер команды.
+ - Первым делом, быстро заполняются здания.
+ - Если нас выбили из здания, то Лидер команды запускает рейд.
+ - Все остальные участники команды заполняют рейд своего Лидера.
+ - Соблюдать особые указания команды.
 
 # Rules from the game
 
@@ -93,6 +99,7 @@ Teams appear in one of the safe zones (red or blue).
  - Solar Plant. Reduces time to control a building by 50%.
  - Water Tanks appear three times. 36/26/16 minutes before the end of the raid.
 
+# Правила из игры
 Продолжительность: 1 час
 Главная цель: КОНТРОЛИРУЯ ЗДАНИЯ, МЫ ПОЛУЧАЕМ ВОДУ. АЛЬЯНС, КОТОРЫЙ СОБЕРЁТ БОЛЬШЕ ВОДЫ, ПОБЕЖДАЕТ.
 Команды появляются в одной из двух безопасных зон (красной или синей).
@@ -138,6 +145,8 @@ Abandoned Helipad:
  - First time: Alliance 1200, Solo 600
  - Occupation: Alliance 240/min, Solo: 120/min
  - -50% relocator cooldown
+
+## N/A
 
 Центр:
  - Первый раз: Альянс 9000, Соло 4500

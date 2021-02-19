@@ -13,6 +13,8 @@
 ## Chat
 Be respectful in state chat/discord. Don't be abusive or disrespectful. Remember you're better than them. If you don't like what they say, then block them. Don't feed the trolls.
 
+
+## Чат
 Будьте уважительными в чате штата и Discord. Общайтесь вежливо и без оскорблений. Помните, вы лучше, чем они. Если вам не нравится то, что кто-то говорит там - заблокируйте их. Не кормите троллей.
 
 ## Attack
@@ -27,7 +29,8 @@ Be respectful in state chat/discord. Don't be abusive or disrespectful. Remember
     - Exception: Accounts not in an alliance.
 3. No attacking those in top 20 during RR weekend. No attacking alliances during their horde or trap.
 
-**1.** Не бить плитки! Так же не собирать ресурсы на территории (в улье) других альянсов. На территории альянсов, входящих в семью, можно.
+## Атака
+1. Не бить плитки! Так же не собирать ресурсы на территории (в улье) других альянсов. На территории альянсов, входящих в семью, можно.
   - Исключение: если другой альянс фармит на нашей территории, в таком случае можно сбить с плитки.
   - Удар по палаткам не считается нападением на плитку.
 2. При атаке на других игроков/альянсы:
@@ -44,6 +47,7 @@ Be respectful in state chat/discord. Don't be abusive or disrespectful. Remember
   - That doesn't mean being there for the entire time. But only getting minimum rewards, staying in hive and not helping does not count as participating. 
   - Exception: Communicating ahead of time that you'll not be available.
 
+## Участие
 1. Необходимо общение. Проверяйте свои ЛС, отвечайте или следуйте инструкциям. Тоже самое с чатом альянса.
 2. Активное участие в Вызове Альянсов ("Throwdown" выполнение требований, которые будут опубликованы в `#🥊throwdown` Discord).
 Участие в Бете ("Showdown" отправлять правильный состав войск, который будет опубликован в `#⚔showdown-beta` Discord), а так же SvS ("Война штатов" информация размещается в `#🇫🇲state-vs-state` Discord).

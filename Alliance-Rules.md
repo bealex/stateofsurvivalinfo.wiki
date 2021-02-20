@@ -4,7 +4,7 @@
 1. No attacks on settlements during the fortress fight, in the bunker/facility area.
 2. State peace during week of prep once we are matched. State peace ends after revival stage and once vouchers are over.
 
-##Общие
+## Общие
 1. Не нападать на поселения во время сражений за объекты на территории бункера/крепости.
 2. Перемирие в штате на время недели подготовки к SvS с момента определения противника. Перемирие заканчивается после стадии возрождения, когда истекает срок использования купонов.
 

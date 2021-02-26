@@ -11,7 +11,7 @@ If you are new to this event, please read [common information](https://github.co
  - follow **the chat** (both alliance and raid/team).
  - marches must be: **66/8/26 or 60/10/30** (or close to that). All the time.
 
-# Важно. Пожалуйста, делайте так.
+# Важно. Пожалуйста, следуйте этому.
  - **не перемещаться** с места, если только лидер не скажет этого.
  - всегда **заполнять рейды**.
  - **следить за чатами**(чат альянса и чат рейда/команды).

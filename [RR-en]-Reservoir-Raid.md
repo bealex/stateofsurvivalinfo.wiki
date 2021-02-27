@@ -1,6 +1,6 @@
-Languages: [English](https://github.com/bealex/stateofsurvivalinfo/wiki/Reservoir-Raid) [Русский](https://github.com/bealex/stateofsurvivalinfo/wiki/Reservoir-Raid-ru)
+Languages: [English](https://github.com/bealex/stateofsurvivalinfo/wiki/Reservoir-Raid) [Русский](https://github.com/bealex/stateofsurvivalinfo/wiki/%5BRR-ru%5D-Рейд-на-воду)
 
-If you are new to this event, please read [common information](https://github.com/bealex/stateofsurvivalinfo/wiki/Reservoir-Raid#rules-from-the-game).
+If you are new to this event, please read [common information](#rules-from-the-game).
 
 # Event organizer: 
  - bealex ʕ ᵔᴥᵔ ʔ

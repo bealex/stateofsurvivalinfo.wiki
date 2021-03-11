@@ -12,6 +12,9 @@ If you are new to this event, please read [common information](#rules-from-the-g
  - follow **the chat** (both alliance and raid/team).
  - marches must be: **66/8/26 or 60/10/30** (or close to that). All the time.
 
+# Reservists
+Please join only if your team leader asks to. Currently we have 3 teams, ideally 10 participants each. This way we have specific number of rally leaders and rally fillers. And buildings are distributed according to that. Reservists must follow same plan. For example, if 3 people are missing in team 1, 1 is missing in team 2 and team 3 is full, no team 3 reservists can join. And we need 3 reservists for team 1, 1 reservist for team 2.
+
 # Event progression
  - Registration (Monday/Tuesday). Please register if you want to participate. If you can't or forgot, tell organizer via in-game private message or Discord.
  - Team gathering (Wednesday/Thursday). Organizer does it based on some internal magic. Then team registration. Registration ends on Thursday, 23:59 UTC.
